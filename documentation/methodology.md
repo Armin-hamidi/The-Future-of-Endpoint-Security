@@ -1,0 +1,7 @@
+# Methodology and limitations
+
+See paper sections 2, 9–12, 16–19. The review is targeted, not systematic. The bibliography lists the original title, author/organization, year, link and evidence type for each of 32 references. Web search returned accessible publication landing pages/abstracts and official documentation; full text was not independently read for every source. ENISA's own domain was blocked, so its EU Publications Office bibliographic record was used. AV-Comparatives' reproduction restriction is respected by not copying its proprietary result tables or rankings. No external data or figures are redistributed.
+
+Analytical outputs are conditional expected values, not recorded endpoint events. Prevalence and FPR ranges are hypothetical. The four grids comprise 16 precision, 16 dependence, 9 storage and 12 workload combinations. All are deterministic. No raw empirical results exist because there was no product or dataset test. The published evidence CSV records selected numeric facts with source IDs, separate from original calculations. The quantitative script asserts selected results and records versions in `data/execution.txt`.
+
+Future work: an authorized, matched baseline and incremental-layer pilot with independent labels, representative benign activity, resource measurements, and clearly defined incident and event denominators. No offensive procedures or live malware are included.

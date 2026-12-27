@@ -1,0 +1,14 @@
+source_id,study,metric,value,unit,scope
+12,Yang et al. 2024,Network alerts,115000000,alerts,One SOC over four years
+12,Yang et al. 2024,Daily alerts lower bound,24000,alerts/day,One SOC
+12,Yang et al. 2024,Daily alerts upper bound,134000,alerts/day,One SOC
+12,Yang et al. 2024,Alerts associated with true attacks,0.01,percent,Network alerts; not EDR performance
+12,Yang et al. 2024,Alerts associated with unsuccessful attempts,27,percent,Network alerts
+12,Yang et al. 2024,Benign triggers,49,percent,Network alerts
+12,Yang et al. 2024,Mean post-attack investigation duration,53,days,Study-specific
+9,Hassan et al. 2020,Maximum long-term log-retention burden reduction,87,percent,RapSheet prototype
+15,Pendlebury et al. 2019,Android applications,129000,applications,Approximate dataset size
+13,Anderson and Roth 2018,EMBER features,1100000,file records,Static PE features
+14,Harang and Rudd 2020,SOREL-20M size,20000000,file records,Approximate; static PE features
+17,Kent 2015,LANL telemetry events,1648275307,events,De-identified multi-source events
+17,Kent 2015,LANL observation period,58,days,Historical logs

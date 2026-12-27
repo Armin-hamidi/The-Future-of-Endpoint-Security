@@ -1,0 +1,4 @@
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Matplotlib 3.10.8
+Platform Linux-6.18.64-x86_64-with-glibc2.41
+53 deterministic scenario rows; assertions passed. No random seed needed. No product or endpoint telemetry collected.
